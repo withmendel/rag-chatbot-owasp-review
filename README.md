@@ -1,1 +1,1 @@
-# rag-chatbot-owasp-review
+This repository contains a simple RAG chatbot built with Streamlit and OpenAI. It includes a self-assessment against the OWASP LLM Top 10 (2025) in the security-review.md file. Note: The .env file is not included for security reasons.
